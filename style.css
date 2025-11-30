@@ -1,0 +1,45 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: white;
+}
+
+.id-card {
+    width: 300px;
+    margin: 50px auto;
+    background-color: aqua;
+    border: 1px solid black;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.id-header {
+    background-color: #4CAF50;
+    color: black;
+    padding: 10px;
+    text-align: center;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+
+.id-photo {
+    text-align: center;
+    padding: 20px;
+}
+
+.id-photo img {
+    border-radius: 50%;
+    width: 100px;
+    height: 100px;
+}
+
+.id-details {
+    padding: 20px;
+}
+
+.id-details p {
+    margin-bottom: 10px;
+}
+
+.id-details strong {
+    font-weight: bold;
+}
